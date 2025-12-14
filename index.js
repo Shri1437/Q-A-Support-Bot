@@ -1,3 +1,4 @@
+// Set up
 import express from "express";
 import dotenv from "dotenv";
 import { runCrawlAndIndex, generateAnswer } from "./src/rag.js";
